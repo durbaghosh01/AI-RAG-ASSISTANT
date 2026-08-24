@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f6f8;
+}
+
+
+.container {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+}
+
+
+h1 {
+
+    text-align: center;
+
+    color: #222;
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    color: #666;
+
+    margin-bottom: 30px;
+}
+
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 2px 10px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+h2 {
+
+    margin-top: 0;
+}
+
+
+input[type="file"] {
+
+    margin: 15px 0;
+
+    display: block;
+}
+
+
+textarea {
+
+    width: 100%;
+
+    min-height: 120px;
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    resize: vertical;
+}
+
+
+button {
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+button:hover {
+
+    background: #1d4ed8;
+}
+
+
+#uploadStatus {
+
+    margin-top: 15px;
+
+    font-weight: bold;
+}
+
+
+#answer {
+
+    background: #f8fafc;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    min-height: 80px;
+
+    line-height: 1.6;
+}
